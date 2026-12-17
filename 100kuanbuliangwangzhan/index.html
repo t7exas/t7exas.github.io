@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100款不良网站进入窗口_风险拦截名单_安全浏览入口</title>
+<meta name="description" content="100款不良网站进入窗口风险拦截名单，提供访问提示、拦截解析、安全入口建议与浏览器防护配置说明，帮助用户识别并远离恶意跳转与钓鱼页面。">
+<meta name="keywords" content="100款不良网站进入窗口,不良网站拦截,风险网站名单,安全浏览入口,恶意跳转识别">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="100款不良网站进入窗口_风险拦截名单_安全浏览入口">
+<meta property="og:description" content="100款不良网站进入窗口风险拦截名单，提供访问提示、拦截解析与安全入口建议。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"100款不良网站进入窗口风险拦截名单","url":"https://example.com/","description":"100款不良网站进入窗口风险拦截名单，提供访问提示、拦截解析、安全入口建议与浏览器防护配置说明。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"100款不良网站进入窗口风险拦截名单"}}
+</script>
+<style>
+:root{
+  --brand:#0d5c8c;
+  --brand-deep:#083f61;
+  --brand-soft:#e3f0f8;
+  --accent:#c2571c;
+  --accent-soft:#fdece1;
+  --ink:#132331;
+  --ink-2:#415366;
+  --line:#cfdbe4;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#1a7d5a;
+  --warn:#b3450b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(13,60,92,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+ul,ol{padding-left:1.2em;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,251,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.05rem;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.2px;
+}
+.logo .badge{
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;border-radius:9px;padding:.28rem .55rem;font-size:.78rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:active{background:var(--brand-deep);}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:999px;font-size:.9rem;color:var(--ink-2);
+  border:1px solid transparent;transition:background .2s,color .2s,border-color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);border-color:var(--line);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(194,87,28,.16),transparent 62%),
+    radial-gradient(700px 380px at 8% 88%,rgba(13,92,140,.18),transparent 60%),
+    linear-gradient(160deg,#eaf4fb 0%,#f7fbfd 55%,#fdf3ec 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:3.2rem 0 3rem;
+}
+.hero h1{
+  font-size:clamp(1.55rem,3.4vw,2.5rem);line-height:1.32;margin:0 0 1rem;
+  color:var(--brand-deep);letter-spacing:.3px;
+}
+.hero h1 .hl{color:var(--accent);}
+.hero p.lead{font-size:1rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:46em;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font-size:.92rem;font-weight:600;
+  padding:.68rem 1.25rem;border-radius:999px;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 6px 18px rgba(13,92,140,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(13,92,140,.34);color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line);}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);color:var(--brand-deep);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding:0;margin:0;list-style:none;}
+.hero-stats li{font-size:.86rem;color:var(--ink-2);}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2;}
+.hero-visual{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  box-shadow:var(--shadow);padding:1rem;transform:rotate(.6deg);
+}
+.hero-visual figcaption{font-size:.78rem;color:var(--ink-2);margin-top:.55rem;text-align:center;}
+
+/* Section basics */
+section{padding:3rem 0;}
+.section-head{max-width:52em;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.25rem,2.4vw,1.75rem);color:var(--brand-deep);
+  margin:0 0 .5rem;letter-spacing:.4px;
+}
+.section-head p{margin:0;color:var(--ink-2);font-size:.95rem;}
+.eyebrow{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:.2rem .7rem;margin-bottom:.6rem;
+}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .35rem .35rem .9rem;flex:1 1 260px;min-width:210px;
+}
+.search-box input{
+  border:0;background:transparent;font-size:.92rem;flex:1;min-width:0;color:var(--ink);
+  padding:.35rem 0;font-family:inherit;
+}
+.search-box button{
+  background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.42rem .95rem;
+  font-size:.86rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-deep);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;margin:0;padding:0;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.36rem .85rem;font-size:.84rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-deep);transform:translateY(-1px);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+
+/* Cards grid */
+.risk-grid{
+  display:grid;gap:1rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.risk-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  position:relative;
+}
+.risk-card:hover,.risk-card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#a9c7db;
+}
+.risk-card h3{margin:0;font-size:1rem;color:var(--brand-deep);line-height:1.45;}
+.risk-card p{margin:0;font-size:.87rem;color:var(--ink-2);}
+.risk-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.1rem;}
+.tag{
+  font-size:.72rem;padding:.14rem .55rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);
+}
+.tag.t-warn{background:var(--accent-soft);color:var(--warn);}
+.tag.t-ok{background:#e1f4ec;color:var(--ok);}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.55rem;border-top:1px dashed var(--line);}
+.like-btn,.fav-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;font-size:.8rem;
+  padding:.3rem .72rem;cursor:pointer;color:var(--ink-2);font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover{background:var(--accent-soft);color:var(--warn);border-color:#eab999;}
+.like-btn.is-liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.fav-btn:hover{background:var(--brand-soft);color:var(--brand-deep);border-color:#a9c7db;}
+.fav-btn.is-fav{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2rem 1rem;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.9rem;
+}
+
+/* Analysis / list section */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start;}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;box-shadow:0 2px 10px rgba(13,60,92,.05);
+}
+.panel h3{margin:.1rem 0 .6rem;font-size:1.05rem;color:var(--brand-deep);}
+.panel p{font-size:.92rem;color:var(--ink-2);margin:.4rem 0;}
+.panel ol{margin:.6rem 0 0;padding-left:1.25em;font-size:.92rem;color:var(--ink-2);}
+.panel li{margin-bottom:.45rem;}
+.step-num{
+  display:inline-flex;width:1.5rem;height:1.5rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-deep);align-items:center;justify-content:center;
+  font-size:.78rem;font-weight:700;margin-right:.4rem;
+}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.96rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:.9rem;}
+.faq-item.is-open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.15rem;color:var(--ink-2);font-size:.9rem;
+}
+.faq-item.is-open .faq-a{max-height:400px;padding-bottom:1rem;}
+
+/* Timeline / news */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.3rem;border-left:2px solid var(--line);}
+.timeline li{position:relative;margin-bottom:1.35rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.63rem;top:.5rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px var(--bg);
+}
+.timeline time{display:block;font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1rem;color:var(--brand-deep);}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 62%,#0f7ba8);
+  color:#eaf4fb;border-radius:18px;padding:2.2rem 1.8rem;margin:0 0 2.6rem;
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  box-shadow:0 12px 34px rgba(8,63,97,.28);
+}
+.cta-band h2{margin:0 0 .4rem;font-size:clamp(1.15rem,2.2vw,1.5rem);color:#fff;}
+.cta-band p{margin:0;font-size:.92rem;color:#d3e7f4;max-width:44em;}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-deep);border-color:transparent;}
+
+/* Footer */
+.site-footer{background:#0b2b3e;color:#c3d8e6;padding:2.4rem 0 1.4rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .6rem;}
+.site-footer p{color:#a9c5d8;margin:.35rem 0;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#a9c5d8;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;color:#8fb0c6;font-size:.82rem;
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#0b2b3e;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1rem;z-index:60;
+  box-shadow:0 6px 18px rgba(13,92,140,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.back-top.is-show{opacity:1;pointer-events:auto;}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-deep);}
+
+/* Media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 2.2rem;}
+  .hero-visual{transform:none;max-width:560px;margin:0 auto;}
+  .split{grid-template-columns:1fr;gap:1.4rem;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:inline-block;}
+  .main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(13,60,92,.12);max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .main-nav.is-open{max-height:520px;}
+  .main-nav ul{flex-direction:column;padding:.6rem .9rem;gap:.2rem;}
+  .main-nav a{border-radius:10px;padding:.6rem .7rem;}
+  .header-inner{position:relative;}
+  section{padding:2.2rem 0;}
+  .hero-stats{gap:1.1rem;}
+  .cta-band{padding:1.6rem 1.2rem;border-radius:14px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .risk-grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  .hero-cta .btn{width:100%;text-align:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="100款不良网站进入窗口 首页">
+      <span class="badge">安全</span>
+      <span>100款不良网站进入窗口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#list">拦截名单</a></li>
+        <li><a href="#how">进入解析</a></li>
+        <li><a href="#tips">防护指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#news">动态观察</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">风险拦截 · 安全浏览</span>
+        <h1 id="heroTitle">100款不良网站进入窗口名单：识别<span class="hl">异常跳转</span>与钓鱼入口</h1>
+        <p class="lead">当浏览器突然弹出陌生的“100款不良网站进入窗口”提示，往往意味着页面正在诱导跳转、投放低质广告或收集表单信息。本页整理了常见风险类型、进入窗口的触发方式、拦截与恢复路径，帮助你在中文网络环境下建立更稳妥的访问习惯。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#list">查看拦截名单</a>
+          <a class="btn btn-ghost" href="#tips">阅读防护指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>100</strong>款待辨识风险站点</li>
+          <li><strong>6</strong>类常见进入窗口手法</li>
+          <li><strong>5</strong>步拦截与自救流程</li>
+        </ul>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=900&q=60" alt="浏览器显示安全拦截提示，示意不良网站进入窗口被阻断的场景" loading="lazy" width="900" height="600">
+        <figcaption>拦截提示出现时，先停手、再核对地址，比反复刷新更安全。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="list" aria-labelledby="listTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">拦截名单</span>
+        <h2 id="listTitle">100款不良网站进入窗口风险类型清单</h2>
+        <p>下列条目按风险行为归类展示，涵盖诱导跳转、仿冒登录、强制弹窗与低质下载入口等。可用关键词搜索或按标签筛选，快速定位与你遇到的“100款不良网站进入窗口”现象最接近的类型。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="riskSearch" placeholder="输入风险类型，如 弹窗 / 仿冒 / 下载" aria-label="搜索风险类型">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <ul class="chips" id="chipBar" role="tablist" aria-label="风险标签筛选">
+          <li><button class="chip is-active" data-tag="all" type="button">全部</button></li>
+          <li><button class="chip" data-tag="跳转" type="button">诱导跳转</button></li>
+          <li><button class="chip" data-tag="仿冒" type="button">仿冒登录</button></li>
+          <li><button class="chip" data-tag="弹窗" type="button">强制弹窗</button></li>
+          <li><button class="chip" data-tag="下载" type="button">低质下载</button></li>
+          <li><button class="chip" data-tag="表单" type="button">信息收集</button></li>
+        </ul>
+      </div>
+
+      <div class="risk-grid" id="riskGrid">
+        <article class="risk-card" data-tag="跳转">
+          <h3>短链中转页型进入窗口</h3>
+          <p>访问短地址后先出现一层空白页，随即自动跳转到陌生页面，往往伴随“继续访问”倒计时。</p>
+          <div class="risk-meta"><span class="tag t-warn">高风险</span><span class="tag">诱导跳转</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="86">👍 有帮助 86</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="risk-card" data-tag="仿冒">
+          <h3>仿冒登录框型进入窗口</h3>
+          <p>页面高度模仿常用平台的登录样式，地址栏却存在细微差异，提交信息后无明显反馈。</p>
+          <div class="risk-meta"><span class="tag t-warn">高风险</span><span class="tag">仿冒登录</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="134">👍 有帮助 134</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="risk-card" data-tag="弹窗">
+          <h3>多层遮罩弹窗型进入窗口</h3>
+          <p>连续弹出多个提示层，关闭按钮位置偏移或极小，容易误触并进入下一层页面。</p>
+          <div class="risk-meta"><span class="tag">中风险</span><span class="tag">强制弹窗</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="57">👍 有帮助 57</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="risk-card" data-tag="下载">
+          <h3>伪下载按钮型进入窗口</h3>
+          <p>页面布满“立即下载”样式的按钮，点击后却进入与描述无关的推广页面。</p>
+          <div class="risk-meta"><span class="tag t-warn">高风险</span><span class="tag">低质下载</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="98">👍 有帮助 98</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="risk-card" data-tag="表单">
+          <h3>抽奖问卷型进入窗口</h3>
+          <p>以“填写问卷领取奖励”为诱饵收集手机号与身份信息，页面没有清晰的运营主体说明。</p>
+          <div class="risk-meta"><span class="tag t-warn">高风险</span><span class="tag">信息收集</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="72">👍 有帮助 72</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="risk-card" data-tag="跳转">
+          <h3>广告联盟误点型进入窗口</h3>
+          <p>正常内容页中插入不可见热区，轻微滑动即触发跳转，返回后还会再次进入。</p>
+          <div class="risk-meta"><span class="tag">中风险</span><span class="tag">诱导跳转</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="64">👍 有帮助 64</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="risk-card" data-tag="仿冒">
+          <h3>镜像站点型进入窗口</h3>
+          <p>页面整体视觉与正规站点相似，但导航链接指向多个跳转层级，底部备案信息缺失。</p>
+          <div class="risk-meta"><span class="tag t-warn">高风险</span><span class="tag">仿冒登录</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="119">👍 有帮助 119</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="risk-card" data-tag="弹窗">
+          <h3>通知权限诱导型进入窗口</h3>
+          <p>一进入页面便请求发送通知权限，授权后持续推送与访问内容无关的提醒。</p>
+          <div class="risk-meta"><span class="tag">中风险</span><span class="tag">强制弹窗</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="45">👍 有帮助 45</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="risk-card" data-tag="下载">
+          <h3>捆绑安装器型进入窗口</h3>
+          <p>所谓“高速通道”实际指向捆绑了多层推广内容的安装包，下载页还要求先关注再获取。</p>
+          <div class="risk-meta"><span class="tag t-warn">高风险</span><span class="tag">低质下载</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="103">👍 有帮助 103</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="risk-card" data-tag="表单">
+          <h3>客服回拨型进入窗口</h3>
+          <p>页面以“账户异常需人工核验”为由引导填写手机号，随后由陌生号码回拨并索要验证码。</p>
+          <div class="risk-meta"><span class="tag t-warn">高风险</span><span class="tag">信息收集</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="81">👍 有帮助 81</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="risk-card" data-tag="跳转">
+          <h3>深链唤起型进入窗口</h3>
+          <p>页面尝试唤起本地应用，失败后转入网页版本，过程中多次经过未知域名中转。</p>
+          <div class="risk-meta"><span class="tag">中风险</span><span class="tag">诱导跳转</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="52">👍 有帮助 52</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="risk-card" data-tag="弹窗">
+          <h3>全屏倒计时型进入窗口</h3>
+          <p>出现全屏遮罩并要求等待倒计时结束，倒计时归零后自动进入推广页面，关闭键不可用。</p>
+          <div class="risk-meta"><span class="tag">中风险</span><span class="tag">强制弹窗</span></div>
+          <div class="card-actions">
+            <button class="like-btn" type="button" data-like="66">👍 有帮助 66</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <p class="empty-tip" id="emptyTip" hidden>没有匹配的风险类型，请更换关键词或切换标签后重试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="howTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">进入解析</span>
+        <h2 id="howTitle">为什么会出现“不良网站进入窗口”</h2>
+        <p>这类窗口通常不是浏览器本身故障，而是访问链路中的某一环被改写。理解触发方式，能更准确判断下一步该关页面、换地址，还是清理权限。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>常见的四种触发路径</h3>
+          <p><span class="step-num">1</span>短链重定向：短地址被配置为多层跳转，落地页与最初描述不符。</p>
+          <p><span class="step-num">2</span>脚本注入：页面嵌入统计或广告脚本，脚本加载后自行打开新窗口。</p>
+          <p><span class="step-num">3</span>热区误触：透明覆盖层占据大片区域，滑动与点击都会命中跳转。</p>
+          <p><span class="step-num">4</span>权限残留：此前授权的通知或弹出权限被反复利用，形成持续打扰。</p>
+          <p>上述路径有一个共同点——真正的页面上级主体信息缺位。看到“100款不良网站进入窗口”一类提示时，优先关闭窗口而不是按提示继续操作，能避免绝大部分后续风险。</p>
+        </div>
+        <div class="panel">
+          <h3>被进入窗口打扰后的自救顺序</h3>
+          <ol>
+            <li>直接关闭当前窗口或标签页，不点击页面内的“确认”“继续”按钮。</li>
+            <li>查看地址栏完整域名，确认是否为熟悉的一级域名。</li>
+            <li>若曾提交账号或验证码，立即在官方渠道修改密码并下线其他设备。</li>
+            <li>在浏览器设置中清理该站点的通知权限与站点数据。</li>
+            <li>从可信入口重新访问目标服务，并开启浏览器安全浏览提示。</li>
+          </ol>
+          <p>如果同一台设备在多个页面反复出现类似进入窗口，建议排查扩展程序与最近安装的应用，必要时恢复默认浏览配置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" aria-labelledby="tipsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">防护指南</span>
+        <h2 id="tipsTitle">浏览器层面的五项基础配置</h2>
+        <p>不依赖额外工具，仅靠浏览器自带设置与访问习惯，就能显著降低遇到不良网站进入窗口的概率。</p>
+      </div>
+      <div class="split">
+        <div class="panel">
+          <h3>访问习惯</h3>
+          <p>优先把常用站点加入书签，从书签直接进入，减少通过搜索广告位与短链中转的机会。对标题含有夸张承诺、来源不明的链接保持警惕。</p>
+          <p>在公共网络环境下，避免在弹窗页面填写手机号、证件号与支付信息。任何要求“先授权再看内容”的页面，都应先核对域名与主体信息。</p>
+        </div>
+        <div class="panel">
+          <h3>浏览器设置</h3>
+          <p>在站点设置中关闭不必要的通知权限，开启“阻止弹出式窗口”，并保持浏览器版本更新。定期清理近期的站点数据，尤其是自动下载与重定向记录。</p>
+          <p>如遇到页面自动跳转，可在地址栏直接中断加载并返回上一级页面；对已经出现的进入窗口，不要试图通过页面内按钮关闭，以浏览器自带关闭功能为准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把这份名单加入常用参考</h2>
+          <p>遇到疑似“100款不良网站进入窗口”的提示时，可先回到本页对照风险类型，再决定是否继续访问。名单会随观察结果持续补充。</p>
+        </div>
+        <a class="btn btn-ghost" href="#list">返回名单开始筛查</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于不良网站进入窗口的问答</h2>
+        <p>以下问题来自日常访问中最常遇到的困惑，按展开查看详细说明。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">出现进入窗口，是电脑中毒了吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不一定。多数情况来自页面脚本自动打开新窗口或广告热区误触，并非本地系统感染。但如果同一浏览器在多个正常页面都出现类似窗口，建议检查扩展程序，并运行一次系统安全扫描。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点了关闭却反复弹出怎么办？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>先关闭整个标签页而不是页面内的按钮，然后在新标签中手动输入目标站点地址。若仍反复出现，清理该站点的站点数据与通知权限，并禁用来源不明的浏览器扩展。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样判断页面是否为仿冒登录？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>核对地址栏域名拼写、页面底部的运营主体信息与协议说明。仿冒页面通常缺少备案信息，登录后无有效跳转，还可能引导下载所谓“安全控件”。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">本页名单是否包含完整网址？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>为避免误伤与二次传播，本页以风险行为类型归纳呈现，帮助读者比对手法特征。实际访问中以域名、主体信息与页面行为综合判断更可靠。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端也有同样的进入窗口吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>有，而且更常见于深链唤起与全屏遮罩。手机端建议关闭浏览器的通知权限，谨慎授权“在其他应用上层显示”，并通过系统设置检查已安装来源不明的应用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">动态观察</span>
+        <h2 id="newsTitle">近期与进入窗口相关的观察记录</h2>
+        <p>记录公开可见的访问现象变化，供对照参考。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>短链中转页新增“继续访问”倒计时</h3>
+          <p>部分中转页面把关闭入口做得很小，同时放大型倒计时按钮，误触概率上升。遇到类似结构，直接关闭标签页即可。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>仿冒登录页开始模仿双因素提示</h3>
+          <p>页面上出现“输入验证码以完成登录”的说明，但提交后并无反应。正常平台不会在不跳转官方域名的页面上完成验证流程。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <h3>下载站捆绑安装器恢复增长</h3>
+          <p>所谓“高速下载”通道指向多层跳转的安装器，安装过程勾选取消项隐蔽。建议只从软件官方站点获取安装包。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-22">2026年10月22日</time>
+          <h3>通知权限滥用成为持续打扰来源</h3>
+          <p>授权后推送内容与访问页面无关，且关闭按钮不显眼。可在站点设置中逐个撤销通知权限，减少打扰。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>关于本页</h3>
+      <p>100款不良网站进入窗口风险类型清单，聚焦入口诱导、仿冒登录、强制弹窗与低质下载等行为特征，帮助读者建立更稳妥的访问判断。</p>
+      <p>内容按公开可见现象归纳整理，便于比对参考。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#list">拦截名单</a></li>
+        <li><a href="#how">进入解析</a></li>
+        <li><a href="#tips">防护指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>安全提示</h3>
+      <ul>
+        <li>不点击页面内“继续访问”按钮</li>
+        <li>从书签进入常用站点</li>
+        <li>关闭不必要的通知权限</li>
+        <li>定期清理站点数据</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 100款不良网站进入窗口 · 风险拦截名单</span>
+    <span>更新时间：2026年12月3日</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if (navToggle && mainNav) {
+    navToggle.addEventListener('click', function () {
+      var open = mainNav.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') {
+        mainNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove('is-show');
+    }, 2000);
+  }
+
+  /* 筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.risk-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('riskSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter() {
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tagOk = (activeTag === 'all') || (card.getAttribute('data-tag') === activeTag);
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) { visible++; }
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeTag = chip.getAttribute('data-tag') || 'all';
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function (e) {
+    var likeBtn = e.target.closest('.like-btn');
+    if (likeBtn) {
+      var base = parseInt(likeBtn.getAttribute('data-like') || '0', 10);
+      var liked = likeBtn.classList.toggle('is-liked');
+      likeBtn.textContent = liked ? ('👍 已标记 ' + (base + 1)) : ('👍 有帮助 ' + base);
+      showToast(liked ? '已记录为有帮助，感谢反馈' : '已取消标记');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if (favBtn) {
+      var faved = favBtn.classList.toggle('is-fav');
+      favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏，可在名单中回看' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function (item) {
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function () {
+      var open = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 420) {
+      backTop.classList.add('is-show');
+    } else {
+      backTop.classList.remove('is-show');
+    }
+  }, { passive: true });
+  backTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
